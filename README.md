@@ -37,6 +37,7 @@
 
 本仓库提供以下免费资料：
 
+0. **免费公式《上证顶底》主图指标**（完整源码 + 实测统计）→ [点这里](docs/FORMULA-SH-INDEX.md)
 1. 《通达信公式体检清单》
 2. 《选股公式定制需求模板》
 3. 《未来函数排查清单》
@@ -61,6 +62,7 @@
 
 可直接使用的入口：
 
+- [免费公式：上证顶底](docs/FORMULA-SH-INDEX.md)
 - [公式体检申请](.github/ISSUE_TEMPLATE/formula-check.md)
 - [公式定制需求](.github/ISSUE_TEMPLATE/custom-request.md)
 - [服务与报价](docs/SERVICES.md)

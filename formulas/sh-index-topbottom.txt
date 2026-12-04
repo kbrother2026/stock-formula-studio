@@ -1,0 +1,11 @@
+{上证顶底：仅适用上证指数（999999）日线，请作为主图指标使用。}
+出:=CODELIKE('999') AND H-MAX(O,C)<MIN(O,C)-L AND H*1.0001>HHV(H,5) AND NOT(COUNT(C>O,3)=3) AND NOT(C/REF(C,1)>1.01 AND (H-L)/(C-O)<1.3);
+进:=CODELIKE('999') AND H<HHV(H,3) AND HHV(H,2)<HHV(H,5) AND
+    (
+     (C>O AND O<REF(LLV(L,3),1) AND L=LLV(L,5) AND H>=REF(LLV(L,3),1))
+     OR
+     (LLV(L,2)=LLV(L,5) AND V>REF(V,1) AND L<REF(C,1))
+    )
+    AND H<HHV(L,5);
+DRAWICON(出,H+(H-L)/2,8);
+DRAWICON(进,L,7);
