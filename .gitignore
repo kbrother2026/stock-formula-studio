@@ -1,0 +1,26 @@
+# 敏感配置
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 本地行情和数据库
+*.db
+*.sqlite
+*.sqlite3
+*.day
+*.lc5
+*.lc1
+*.blk
+
+# 日志和缓存
+*.log
+__pycache__/
+*.pyc
+.cache/
+
+# 私人交付内容
+private/
+deliverables/
+customers/
